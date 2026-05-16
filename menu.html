@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<!-- saved from url=(0048)file:///C:/Users/RK/Desktop/restaurant.html#menu -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Bliss Restaurant</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link href="./menu_files/css2" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="./menu_files/all.min.css">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#f4fff7;
+      color:#222;
+      overflow-x:hidden;
+    }
+
+    /* NAVBAR */
+    nav{
+      width:100%;
+      position:fixed;
+      top:0;
+      left:0;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 8%;
+      background:rgba(0,0,0,0.4);
+      backdrop-filter:blur(10px);
+      z-index:1000;
+    }
+
+    nav h1{
+      color:#fff;
+      font-size:2rem;
+      font-weight:700;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:#fff;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#ffcc70;
+    }
+
+    /* HERO SECTION */
+    .hero{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+      url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:#fff;
+      animation:bgZoom 12s infinite alternate;
+    }
+
+    @keyframes bgZoom{
+      from{
+        background-size:100%;
+      }
+      to{
+        background-size:110%;
+      }
+    }
+
+    .hero-content h2{
+      font-size:4rem;
+      margin-bottom:20px;
+      animation:fadeUp 1.2s ease;
+    }
+
+    .hero-content p{
+      font-size:1.2rem;
+      max-width:700px;
+      margin:auto;
+      margin-bottom:30px;
+      animation:fadeUp 1.6s ease;
+    }
+
+    .btn{
+      padding:14px 35px;
+      border:none;
+      border-radius:50px;
+      background:linear-gradient(45deg,#ff9800,#ff5722);
+      color:#fff;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.4s;
+      text-decoration:none;
+      display:inline-block;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .btn:hover{
+      transform:translateY(-5px);
+    }
+
+    @keyframes fadeUp{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    section{
+      padding:90px 8%;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .title h2{
+      font-size:2.8rem;
+      color:#2e7d32;
+    }
+
+    .title p{
+      color:#555;
+      margin-top:10px;
+    }
+
+    /* MENU */
+    .menu-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .menu-card{
+      background:#fff;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+      transition:0.4s;
+    }
+
+    .menu-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .menu-card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .menu-content{
+      padding:20px;
+    }
+
+    .menu-content h3{
+      margin-bottom:10px;
+      color:#ff5722;
+    }
+
+    .price{
+      color:#2e7d32;
+      font-weight:600;
+      margin-top:10px;
+    }
+
+    /* GALLERY */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:20px;
+      transition:0.5s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    /* RESERVATION */
+    .reservation{
+      background:linear-gradient(135deg,#2e7d32,#66bb6a);
+      border-radius:30px;
+      color:#fff;
+      text-align:center;
+      padding:60px;
+      box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    }
+
+    .reservation form{
+      margin-top:30px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .reservation input,
+    .reservation button{
+      padding:15px;
+      border:none;
+      border-radius:50px;
+      outline:none;
+      font-size:1rem;
+    }
+
+    .reservation button{
+      background:#ff9800;
+      color:#fff;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .reservation button:hover{
+      background:#ff5722;
+    }
+
+    /* FOOTER */
+    footer{
+      background:#111;
+      color:#fff;
+      text-align:center;
+      padding:30px;
+      margin-top:50px;
+    }
+
+    .socials{
+      margin-top:15px;
+    }
+
+    .socials i{
+      margin:0 10px;
+      font-size:1.2rem;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .socials i:hover{
+      color:#ff9800;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+
+      .hero-content h2{
+        font-size:2.5rem;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      nav ul{
+        gap:15px;
+      }
+
+      .reservation{
+        padding:30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h1>Nature Bliss</h1>
+
+    <ul>
+      <li><a href="file:///C:/Users/RK/Desktop/restaurant.html#home">Home</a></li>
+      <li><a href="file:///C:/Users/RK/Desktop/restaurant.html#menu">Menu</a></li>
+      <li><a href="file:///C:/Users/RK/Desktop/restaurant.html#gallery">Gallery</a></li>
+      <li><a href="file:///C:/Users/RK/Desktop/restaurant.html#reserve">Reservation</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Peaceful Dining In Nature</h2>
+
+      <p>
+        Experience colorful flavors, peaceful ambience, fresh organic food,
+        and a beautiful natural restaurant atmosphere.
+      </p>
+
+      <a href="file:///C:/Users/RK/Desktop/restaurant.html#menu" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="title">
+      <h2>Popular Menu</h2>
+      <p>Fresh &amp; Delicious Food</p>
+    </div>
+
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <img src="./menu_files/photo-1546069901-ba9599a7e63c">
+        <div class="menu-content">
+          <h3>Green Garden Salad</h3>
+          <p>Healthy fresh vegetables with natural herbs.</p>
+          <div class="price">₹299</div>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="./menu_files/photo-1565299624946-b28f40a0ae38">
+        <div class="menu-content">
+          <h3>Italian Pizza</h3>
+          <p>Cheesy and colorful handmade pizza.</p>
+          <div class="price">₹499</div>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="./menu_files/photo-1555939594-58d7cb561ad1">
+        <div class="menu-content">
+          <h3>Grilled Steak</h3>
+          <p>Juicy grilled steak with organic spices.</p>
+          <div class="price">₹799</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="title">
+      <h2>Food Gallery</h2>
+      <p>Nature &amp; Food Together</p>
+    </div>
+
+    <div class="gallery">
+      <img src="./menu_files/photo-1515003197210-e0cd71810b5f">
+      <img src="./menu_files/photo-1504674900247-0877df9cc836">
+      <img src="./menu_files/photo-1414235077428-338989a2e8c0">
+      <img src="./menu_files/photo-1552566626-52f8b828add9">
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section id="reserve">
+
+    <div class="reservation">
+
+      <h2>Book Your Table</h2>
+
+      <p>
+        Reserve your peaceful dining experience now.
+      </p>
+
+      <form>
+        <input type="text" placeholder="Your Name" required="">
+        <input type="email" placeholder="Email Address" required="">
+        <input type="date" required="">
+        <button type="submit">Reserve Now</button>
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h2>Nature Bliss Restaurant</h2>
+
+    <p>
+      Bringing nature and delicious food together.
+    </p>
+
+    <div class="socials">
+      <i class="fab fa-facebook"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-twitter"></i>
+    </div>
+
+    <p style="margin-top:15px;">
+      © 2026 Nature Bliss Restaurant
+    </p>
+  </footer>
+
+
+</body></html>

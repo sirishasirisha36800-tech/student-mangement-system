@@ -1,0 +1,556 @@
+export default function PremiumFurnitureWebsite() {
+  const categories = [
+    {
+      title: 'Modern Sofas',
+      image:
+        'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop',
+    },
+    {
+      title: 'Luxury Chairs',
+      image:
+        'https://images.unsplash.com/photo-1519947486511-46149fa0a254?q=80&w=1200&auto=format&fit=crop',
+    },
+    {
+      title: 'Minimal Tables',
+      image:
+        'https://images.unsplash.com/photo-1499933374294-4584851497cc?q=80&w=1200&auto=format&fit=crop',
+    },
+  ];
+
+  const testimonials = [
+    {
+      name: 'Sophia Miller',
+      review:
+        'The furniture quality is exceptional. Every piece feels elegant and timeless.',
+    },
+    {
+      name: 'James Carter',
+      review:
+        'Beautiful minimal design and fast delivery. My living room looks premium now.',
+    },
+    {
+      name: 'Emma Wilson',
+      review:
+        'A luxury shopping experience from start to finish. Highly recommended.',
+    },
+  ];
+
+  return (
+    <div className="bg-[#f8f6f2] text-[#1f1f1f] min-h-screen font-sans">
+      {/* Navbar */}
+      <header className="flex items-center justify-between px-6 md:px-16 py-6 border-b border-gray-200 sticky top-0 bg-[#f8f6f2]/90 backdrop-blur z-50">
+        <h1 className="text-2xl font-semibold tracking-wide">LUXEWOOD</h1>
+
+        <nav className="hidden md:flex gap-8 text-sm uppercase tracking-wide">
+          <a href="#home" className="hover:text-gray-500 transition">Home</a>
+          <a href="#categories" className="hover:text-gray-500 transition">Categories</a>
+          <a href="#about" className="hover:text-gray-500 transition">About</a>
+          <a href="#testimonials" className="hover:text-gray-500 transition">Testimonials</a>
+        </nav>
+
+        <button className="bg-black text-white px-5 py-2 rounded-full text-sm hover:opacity-90 transition">
+          Shop Now
+        </button>
+      </header>
+
+      {/* Hero Section */}
+      <section
+        id="home"
+        className="grid md:grid-cols-2 gap-10 items-center px-6 md:px-16 py-20"
+      >
+        <div>
+          <p className="uppercase tracking-[0.3em] text-sm text-gray-500 mb-4">
+            Premium Minimal Furniture
+          </p>
+
+          <h2 className="text-5xl md:text-7xl font-light leading-tight mb-6">
+            Crafted for
+            <span className="block italic">Modern Living</span>
+          </h2>
+
+          <p className="text-gray-600 text-lg leading-relaxed mb-8 max-w-lg">
+            Discover luxury furniture with clean aesthetics, timeless craftsmanship,
+            and elegant interiors designed for contemporary homes.
+          </p>
+
+          <div className="flex gap-4 flex-wrap">
+            <button className="bg-black text-white px-7 py-3 rounded-full hover:opacity-90 transition">
+              Explore Collection
+            </button>
+
+            <button className="border border-black px-7 py-3 rounded-full hover:bg-black hover:text-white transition">
+              View Catalog
+            </button>
+          </div>
+        </div>
+
+        <div className="relative">
+          <img
+            src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1400&auto=format&fit=crop"
+            alt="Luxury Furniture"
+            className="rounded-[2rem] shadow-2xl object-cover h-[500px] w-full"
+          />
+
+          <div className="absolute bottom-6 left-6 bg-white/80 backdrop-blur px-5 py-4 rounded-2xl shadow-lg">
+            <p className="text-sm text-gray-500">New Collection</p>
+            <h3 className="text-xl font-medium">Scandinavian Lounge Set</h3>
+          </div>
+        </div>
+      </section>
+
+      {/* Categories */}
+      <section id="categories" className="px-6 md:px-16 py-20">
+        <div className="flex items-center justify-between mb-12 flex-wrap gap-4">
+          <div>
+            <p className="uppercase tracking-[0.2em] text-sm text-gray-500 mb-2">
+              Categories
+            </p>
+            <h2 className="text-4xl font-light">Shop by Collection</h2>
+          </div>
+
+          <button className="border border-black px-6 py-2 rounded-full hover:bg-black hover:text-white transition">
+            Browse All
+          </button>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          {categories.map((item, index) => (
+            <div
+              key={index}
+              className="group bg-white rounded-[2rem] overflow-hidden shadow-md hover:shadow-2xl transition duration-500"
+            >
+              <div className="overflow-hidden">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="h-80 w-full object-cover group-hover:scale-105 transition duration-500"
+                />
+              </div>
+
+              <div className="p-6">
+                <h3 className="text-2xl font-light mb-3">{item.title}</h3>
+                <p className="text-gray-500 mb-5">
+                  Elegant handcrafted furniture designed for modern spaces.
+                </p>
+
+                <button className="text-sm uppercase tracking-wide border-b border-black pb-1 hover:text-gray-500 hover:border-gray-500 transition">
+                  Explore
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section
+        id="about"
+        className="grid md:grid-cols-2 gap-10 items-center px-6 md:px-16 py-20 bg-white"
+      >
+        <img
+          src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?q=80&w=1400&auto=format&fit=crop"
+          alt="Interior"
+          className="rounded-[2rem] h-[500px] object-cover w-full shadow-xl"
+        />
+
+        <div>
+          <p className="uppercase tracking-[0.2em] text-sm text-gray-500 mb-4">
+            About Us
+          </p>
+
+          <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight">
+            Timeless Design with
+            <span className="block italic">Premium Craftsmanship</span>
+          </h2>
+
+          <p className="text-gray-600 leading-relaxed text-lg mb-6">
+            At LuxeWood, we combine elegant aesthetics with durable materials to
+            create furniture that transforms your home into a sophisticated living
+            experience.
+          </p>
+
+          <div className="grid grid-cols-2 gap-6 mt-10">
+            <div>
+              <h3 className="text-4xl font-light">12+</h3>
+              <p className="text-gray-500">Years Experience</p>
+            </div>
+
+            <div>
+              <h3 className="text-4xl font-light">5K+</h3>
+              <p className="text-gray-500">Happy Clients</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section id="testimonials" className="px-6 md:px-16 py-20">
+        <div className="text-center mb-14">
+          <p className="uppercase tracking-[0.2em] text-sm text-gray-500 mb-2">
+            Testimonials
+          </p>
+          <h2 className="text-4xl font-light">What Our Clients Say</h2>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          {testimonials.map((item, index) => (
+            <div
+              key={index}
+              className="bg-white p-8 rounded-[2rem] shadow-md hover:shadow-xl transition"
+            >
+              <div className="text-5xl text-gray-300 mb-4">“</div>
+
+              <p className="text-gray-600 leading-relaxed mb-6">
+                {item.review}
+              </p>
+
+              <div>
+                <h4 className="font-medium text-lg">{item.name}</h4>
+                <p className="text-sm text-gray-500">Verified Buyer</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Newsletter */}
+      <section className="px-6 md:px-16 pb-20">
+        <div className="bg-black text-white rounded-[2rem] p-10 md:p-16 text-center">
+          <p className="uppercase tracking-[0.2em] text-sm text-gray-400 mb-3">
+            Stay Updated
+          </p>
+
+          <h2 className="text-4xl md:text-5xl font-light mb-6">
+            Join Our Design Community
+          </h2>
+
+          <div className="flex flex-col md:flex-row gap-4 justify-center max-w-2xl mx-auto">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              className="flex-1 px-6 py-4 rounded-full text-black outline-none"
+            />
+
+            <button className="bg-white text-black px-8 py-4 rounded-full hover:opacity-90 transition">
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-gray-200 py-8 px-6 md:px-16 flex flex-col md:flex-row justify-between gap-4 text-sm text-gray-500">
+        <p>© 2026 LuxeWood. All rights reserved.</p>
+
+        <div className="flex gap-6">
+          <a href="#" className="hover:text-black transition">Instagram</a>
+          <a href="#" className="hover:text-black transition">Pinterest</a>
+          <a href="#" className="hover:text-black transition">Facebook</a>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+/*
+IMAGE PROMPT FOR AI GENERATION (Use in Midjourney / DALL·E / Leonardo AI):
+
+"Premium minimal furniture shopping website homepage, luxury Scandinavian interior, soft beige and white tones, elegant modern sofa, aesthetic UI design, clean typography, responsive ecommerce layout, premium furniture cards, testimonials section, modern hero banner, glassmorphism details, warm lighting, ultra realistic, minimal aesthetics, professional web design mockup, 4k"
+
+HOW TO RUN IN VS CODE:
+1. Create a React + Vite project:
+   npm create vite@latest furniture-store -- --template react
+
+2. Install Tailwind CSS:
+   npm install -D tailwindcss postcss autoprefixer
+   npx tailwindcss init -p
+
+3. Configure Tailwind in index.css:
+   @tailwind base;
+   @tailwind components;
+   @tailwind utilities;
+
+4. Replace App.jsx with this code.
+
+5. Run project:
+   npm install
+   npm run dev
+*/
+export default function PremiumFurnitureWebsite() {
+  const categories = [
+    {
+      title: 'Modern Sofas',
+      image:
+        'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop',
+    },
+    {
+      title: 'Luxury Chairs',
+      image:
+        'https://images.unsplash.com/photo-1519947486511-46149fa0a254?q=80&w=1200&auto=format&fit=crop',
+    },
+    {
+      title: 'Minimal Tables',
+      image:
+        'https://images.unsplash.com/photo-1499933374294-4584851497cc?q=80&w=1200&auto=format&fit=crop',
+    },
+  ];
+
+  const testimonials = [
+    {
+      name: 'Sophia Miller',
+      review:
+        'The furniture quality is exceptional. Every piece feels elegant and timeless.',
+    },
+    {
+      name: 'James Carter',
+      review:
+        'Beautiful minimal design and fast delivery. My living room looks premium now.',
+    },
+    {
+      name: 'Emma Wilson',
+      review:
+        'A luxury shopping experience from start to finish. Highly recommended.',
+    },
+  ];
+
+  return (
+    <div className="bg-[#f8f6f2] text-[#1f1f1f] min-h-screen font-sans">
+      {/* Navbar */}
+      <header className="flex items-center justify-between px-6 md:px-16 py-6 border-b border-gray-200 sticky top-0 bg-[#f8f6f2]/90 backdrop-blur z-50">
+        <h1 className="text-2xl font-semibold tracking-wide">LUXEWOOD</h1>
+
+        <nav className="hidden md:flex gap-8 text-sm uppercase tracking-wide">
+          <a href="#home" className="hover:text-gray-500 transition">Home</a>
+          <a href="#categories" className="hover:text-gray-500 transition">Categories</a>
+          <a href="#about" className="hover:text-gray-500 transition">About</a>
+          <a href="#testimonials" className="hover:text-gray-500 transition">Testimonials</a>
+        </nav>
+
+        <button className="bg-black text-white px-5 py-2 rounded-full text-sm hover:opacity-90 transition">
+          Shop Now
+        </button>
+      </header>
+
+      {/* Hero Section */}
+      <section
+        id="home"
+        className="grid md:grid-cols-2 gap-10 items-center px-6 md:px-16 py-20"
+      >
+        <div>
+          <p className="uppercase tracking-[0.3em] text-sm text-gray-500 mb-4">
+            Premium Minimal Furniture
+          </p>
+
+          <h2 className="text-5xl md:text-7xl font-light leading-tight mb-6">
+            Crafted for
+            <span className="block italic">Modern Living</span>
+          </h2>
+
+          <p className="text-gray-600 text-lg leading-relaxed mb-8 max-w-lg">
+            Discover luxury furniture with clean aesthetics, timeless craftsmanship,
+            and elegant interiors designed for contemporary homes.
+          </p>
+
+          <div className="flex gap-4 flex-wrap">
+            <button className="bg-black text-white px-7 py-3 rounded-full hover:opacity-90 transition">
+              Explore Collection
+            </button>
+
+            <button className="border border-black px-7 py-3 rounded-full hover:bg-black hover:text-white transition">
+              View Catalog
+            </button>
+          </div>
+        </div>
+
+        <div className="relative">
+          <img
+            src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1400&auto=format&fit=crop"
+            alt="Luxury Furniture"
+            className="rounded-[2rem] shadow-2xl object-cover h-[500px] w-full"
+          />
+
+          <div className="absolute bottom-6 left-6 bg-white/80 backdrop-blur px-5 py-4 rounded-2xl shadow-lg">
+            <p className="text-sm text-gray-500">New Collection</p>
+            <h3 className="text-xl font-medium">Scandinavian Lounge Set</h3>
+          </div>
+        </div>
+      </section>
+
+      {/* Categories */}
+      <section id="categories" className="px-6 md:px-16 py-20">
+        <div className="flex items-center justify-between mb-12 flex-wrap gap-4">
+          <div>
+            <p className="uppercase tracking-[0.2em] text-sm text-gray-500 mb-2">
+              Categories
+            </p>
+            <h2 className="text-4xl font-light">Shop by Collection</h2>
+          </div>
+
+          <button className="border border-black px-6 py-2 rounded-full hover:bg-black hover:text-white transition">
+            Browse All
+          </button>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          {categories.map((item, index) => (
+            <div
+              key={index}
+              className="group bg-white rounded-[2rem] overflow-hidden shadow-md hover:shadow-2xl transition duration-500"
+            >
+              <div className="overflow-hidden">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="h-80 w-full object-cover group-hover:scale-105 transition duration-500"
+                />
+              </div>
+
+              <div className="p-6">
+                <h3 className="text-2xl font-light mb-3">{item.title}</h3>
+                <p className="text-gray-500 mb-5">
+                  Elegant handcrafted furniture designed for modern spaces.
+                </p>
+
+                <button className="text-sm uppercase tracking-wide border-b border-black pb-1 hover:text-gray-500 hover:border-gray-500 transition">
+                  Explore
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section
+        id="about"
+        className="grid md:grid-cols-2 gap-10 items-center px-6 md:px-16 py-20 bg-white"
+      >
+        <img
+          src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?q=80&w=1400&auto=format&fit=crop"
+          alt="Interior"
+          className="rounded-[2rem] h-[500px] object-cover w-full shadow-xl"
+        />
+
+        <div>
+          <p className="uppercase tracking-[0.2em] text-sm text-gray-500 mb-4">
+            About Us
+          </p>
+
+          <h2 className="text-4xl md:text-5xl font-light mb-6 leading-tight">
+            Timeless Design with
+            <span className="block italic">Premium Craftsmanship</span>
+          </h2>
+
+          <p className="text-gray-600 leading-relaxed text-lg mb-6">
+            At LuxeWood, we combine elegant aesthetics with durable materials to
+            create furniture that transforms your home into a sophisticated living
+            experience.
+          </p>
+
+          <div className="grid grid-cols-2 gap-6 mt-10">
+            <div>
+              <h3 className="text-4xl font-light">12+</h3>
+              <p className="text-gray-500">Years Experience</p>
+            </div>
+
+            <div>
+              <h3 className="text-4xl font-light">5K+</h3>
+              <p className="text-gray-500">Happy Clients</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section id="testimonials" className="px-6 md:px-16 py-20">
+        <div className="text-center mb-14">
+          <p className="uppercase tracking-[0.2em] text-sm text-gray-500 mb-2">
+            Testimonials
+          </p>
+          <h2 className="text-4xl font-light">What Our Clients Say</h2>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          {testimonials.map((item, index) => (
+            <div
+              key={index}
+              className="bg-white p-8 rounded-[2rem] shadow-md hover:shadow-xl transition"
+            >
+              <div className="text-5xl text-gray-300 mb-4">“</div>
+
+              <p className="text-gray-600 leading-relaxed mb-6">
+                {item.review}
+              </p>
+
+              <div>
+                <h4 className="font-medium text-lg">{item.name}</h4>
+                <p className="text-sm text-gray-500">Verified Buyer</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Newsletter */}
+      <section className="px-6 md:px-16 pb-20">
+        <div className="bg-black text-white rounded-[2rem] p-10 md:p-16 text-center">
+          <p className="uppercase tracking-[0.2em] text-sm text-gray-400 mb-3">
+            Stay Updated
+          </p>
+
+          <h2 className="text-4xl md:text-5xl font-light mb-6">
+            Join Our Design Community
+          </h2>
+
+          <div className="flex flex-col md:flex-row gap-4 justify-center max-w-2xl mx-auto">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              className="flex-1 px-6 py-4 rounded-full text-black outline-none"
+            />
+
+            <button className="bg-white text-black px-8 py-4 rounded-full hover:opacity-90 transition">
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-gray-200 py-8 px-6 md:px-16 flex flex-col md:flex-row justify-between gap-4 text-sm text-gray-500">
+        <p>© 2026 LuxeWood. All rights reserved.</p>
+
+        <div className="flex gap-6">
+          <a href="#" className="hover:text-black transition">Instagram</a>
+          <a href="#" className="hover:text-black transition">Pinterest</a>
+          <a href="#" className="hover:text-black transition">Facebook</a>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+/*
+IMAGE PROMPT FOR AI GENERATION (Use in Midjourney / DALL·E / Leonardo AI):
+
+"Premium minimal furniture shopping website homepage, luxury Scandinavian interior, soft beige and white tones, elegant modern sofa, aesthetic UI design, clean typography, responsive ecommerce layout, premium furniture cards, testimonials section, modern hero banner, glassmorphism details, warm lighting, ultra realistic, minimal aesthetics, professional web design mockup, 4k"
+
+HOW TO RUN IN VS CODE:
+1. Create a React + Vite project:
+   npm create vite@latest furniture-store -- --template react
+
+2. Install Tailwind CSS:
+   npm install -D tailwindcss postcss autoprefixer
+   npx tailwindcss init -p
+
+3. Configure Tailwind in index.css:
+   @tailwind base;
+   @tailwind components;
+   @tailwind utilities;
+
+4. Replace App.jsx with this code.
+
+5. Run project:
+   npm install
+   npm run dev
+*/

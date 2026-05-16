@@ -1,0 +1,309 @@
+
+<!-- saved from url=(0079)file:///C:/Users/RK/Desktop/export%20default%20function%20OrganicStoreWebs.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body>export default function OrganicStoreWebsite() {
+  const categories = [
+    {
+      title: "Fresh Vegetables",
+      description: "Farm-picked organic vegetables delivered daily.",
+      image:
+        "https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&amp;w=1200&amp;auto=format&amp;fit=crop",
+    },
+    {
+      title: "Natural Fruits",
+      description: "Sweet and healthy fruits grown without chemicals.",
+      image:
+        "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop",
+    },
+    {
+      title: "Organic Dairy",
+      description: "Pure milk, butter, and cheese from grass-fed farms.",
+      image:
+        "https://images.unsplash.com/photo-1563636619-e9143da7973b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop",
+    },
+    {
+      title: "Healthy Grains",
+      description: "Nutritious grains and cereals for every meal.",
+      image:
+        "https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&amp;w=1200&amp;auto=format&amp;fit=crop",
+    },
+  ];
+
+  const products = [
+    {
+      name: "Organic Tomatoes",
+      price: "$8/kg",
+      image:
+        "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?q=80&amp;w=1200&amp;auto=format&amp;fit=crop",
+    },
+    {
+      name: "Fresh Avocados",
+      price: "$12/kg",
+      image:
+        "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?q=80&amp;w=1200&amp;auto=format&amp;fit=crop",
+    },
+    {
+      name: "Natural Honey",
+      price: "$15/jar",
+      image:
+        "https://images.unsplash.com/photo-1587049352851-8d4e89133924?q=80&amp;w=1200&amp;auto=format&amp;fit=crop",
+    },
+    {
+      name: "Organic Spinach",
+      price: "$5/bundle",
+      image:
+        "https://images.unsplash.com/photo-1576045057995-568f588f82fb?q=80&amp;w=1200&amp;auto=format&amp;fit=crop",
+    },
+  ];
+
+  const testimonials = [
+    {
+      name: "Aarav",
+      feedback:
+        "The vegetables are always fresh and delivery is super fast!",
+    },
+    {
+      name: "Priya",
+      feedback:
+        "I love the eco-friendly packaging and healthy products.",
+    },
+    {
+      name: "Rahul",
+      feedback:
+        "Best organic store website I have used. Highly recommended.",
+    },
+  ];
+
+  return (
+    <div classname="bg-green-50 text-gray-800 min-h-screen font-sans">
+      {/* Hero Section */
+      <section classname="relative overflow-hidden bg-gradient-to-br from-green-900 via-green-700 to-green-500 text-white py-24 px-6">
+        <div classname="absolute inset-0 opacity-10">
+          <div classname="absolute top-0 left-0 w-72 h-72 bg-white rounded-full blur-3xl"></div>
+          <div classname="absolute bottom-0 right-0 w-96 h-96 bg-lime-200 rounded-full blur-3xl"></div>
+        </div>
+
+        <div classname="relative max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 items-center">
+          <div>
+            <span classname="inline-block bg-white/20 backdrop-blur-md px-5 py-2 rounded-full text-sm font-medium mb-6 border border-white/20">
+              100% Organic • Fresh Farm Delivery
+            </span>
+
+            <h1 classname="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+              Healthy Organic Food Delivered Fresh Every Day
+            </h1>
+
+            <p classname="text-lg md:text-xl text-green-100 mb-8 leading-relaxed max-w-2xl">
+              Discover naturally grown vegetables, juicy fruits, organic dairy,
+              and healthy grains delivered directly from trusted farms to your
+              home.
+            </p>
+
+            <div classname="flex flex-wrap gap-4 mb-10">
+              <button classname="bg-white text-green-800 px-8 py-4 rounded-2xl font-bold shadow-xl hover:scale-105 transition duration-300">
+                Shop Fresh Products
+              </button>
+
+              <button classname="border-2 border-white px-8 py-4 rounded-2xl font-bold hover:bg-white hover:text-green-800 transition duration-300">
+                Explore Categories
+              </button>
+            </div>
+
+            <div classname="grid grid-cols-3 gap-6 max-w-lg">
+              <div>
+                <h3 classname="text-3xl font-bold">10K+</h3>
+                <p classname="text-green-100 text-sm">Happy Customers</p>
+              </div>
+
+              <div>
+                <h3 classname="text-3xl font-bold">500+</h3>
+                <p classname="text-green-100 text-sm">Organic Products</p>
+              </div>
+
+              <div>
+                <h3 classname="text-3xl font-bold">24/7</h3>
+                <p classname="text-green-100 text-sm">Fast Delivery</p>
+              </div>
+            </div>
+          </div>
+
+          <div classname="relative">
+            <div classname="absolute -top-6 -left-6 bg-white text-green-800 rounded-3xl shadow-2xl px-6 py-4 z-10">
+              <p classname="text-sm font-medium">Freshly Picked Today</p>
+              <h4 classname="text-2xl font-bold">100% Natural</h4>
+            </div>
+
+            <img src="./food_files/photo-1542838132-92c53300491e" alt="Organic Products" classname="rounded-[40px] shadow-2xl w-full h-[550px] object-cover border-4 border-white/20">
+
+            <div classname="absolute -bottom-6 right-6 bg-green-950/90 backdrop-blur-md rounded-3xl px-6 py-5 shadow-2xl border border-white/10">
+              <p classname="text-green-200 text-sm">Special Offer</p>
+              <h4 classname="text-3xl font-bold">20% OFF</h4>
+              <p classname="text-sm text-green-100">On first order delivery</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Delivery Section */}}
+      <section classname="py-16 px-6 max-w-7xl mx-auto">
+        <div classname="grid md:grid-cols-3 gap-8">
+          <div classname="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition">
+            <h3 classname="text-2xl font-bold text-green-700 mb-4">
+              Fast Delivery
+            </h3>
+            <p>
+              Get your fresh organic groceries delivered within hours with our
+              efficient delivery network.
+            </p>
+          </div>
+
+          <div classname="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition">
+            <h3 classname="text-2xl font-bold text-green-700 mb-4">
+              Eco Packaging
+            </h3>
+            <p>
+              Sustainable and biodegradable packaging to protect nature while
+              keeping products fresh.
+            </p>
+          </div>
+
+          <div classname="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition">
+            <h3 classname="text-2xl font-bold text-green-700 mb-4">
+              Farm Fresh
+            </h3>
+            <p>
+              Directly sourced from trusted organic farms to ensure the highest
+              quality and nutrition.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Categories */}
+      <section classname="py-16 px-6 bg-green-100">
+        <div classname="max-w-7xl mx-auto">
+          <div classname="text-center mb-12">
+            <h2 classname="text-4xl font-bold text-green-800 mb-4">
+              Product Categories
+            </h2>
+            <p classname="text-gray-600 text-lg">
+              Browse our wide range of natural and healthy organic products.
+            </p>
+          </div>
+
+          <div classname="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            {categories.map((category, index) =&gt; (
+              <div key="{index}" classname="bg-white rounded-3xl overflow-hidden shadow-lg hover:-translate-y-2 transition">
+                <img src="file:///C:/Users/RK/Desktop/%7Bcategory.image%7D" alt="{category.title}" classname="h-56 w-full object-cover">
+                <div classname="p-6">
+                  <h3 classname="text-2xl font-semibold text-green-700 mb-3">
+                    {category.title}
+                  </h3>
+                  <p classname="text-gray-600">{category.description}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Products */}
+      <section classname="py-16 px-6 max-w-7xl mx-auto">
+        <div classname="text-center mb-12">
+          <h2 classname="text-4xl font-bold text-green-800 mb-4">
+            Featured Products
+          </h2>
+          <p classname="text-gray-600 text-lg">
+            Hand-picked healthy products from our organic collection.
+          </p>
+        </div>
+
+        <div classname="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          {products.map((product, index) =&gt; (
+            <div key="{index}" classname="bg-white rounded-3xl overflow-hidden shadow-lg hover:scale-105 transition">
+              <img src="file:///C:/Users/RK/Desktop/%7Bproduct.image%7D" alt="{product.name}" classname="h-56 w-full object-cover">
+              <div classname="p-6">
+                <h3 classname="text-2xl font-semibold text-green-700 mb-2">
+                  {product.name}
+                </h3>
+                <p classname="text-lg font-medium mb-4">{product.price}</p>
+                <button classname="w-full bg-green-600 text-white py-3 rounded-2xl hover:bg-green-700 transition">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section classname="py-16 px-6 bg-green-700 text-white">
+        <div classname="max-w-7xl mx-auto text-center">
+          <h2 classname="text-4xl font-bold mb-12">Customer Testimonials</h2>
+
+          <div classname="grid md:grid-cols-3 gap-8">
+            {testimonials.map((item, index) =&gt; (
+              <div key="{index}" classname="bg-green-600 rounded-3xl p-8 shadow-xl">
+                <p classname="text-lg italic mb-6">“{item.feedback}”</p>
+                <h4 classname="text-2xl font-semibold">{item.name}</h4>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Newsletter */}
+      <section classname="py-16 px-6 bg-white">
+        <div classname="max-w-4xl mx-auto text-center bg-green-100 rounded-3xl p-10 shadow-lg">
+          <h2 classname="text-4xl font-bold text-green-800 mb-4">
+            Stay Healthy With Us
+          </h2>
+          <p classname="text-gray-700 mb-6 text-lg">
+            Subscribe for fresh offers, healthy recipes, and weekly organic
+            product updates.
+          </p>
+
+          <div classname="flex flex-col md:flex-row gap-4">
+            <input type="email" placeholder="Enter your email" classname="flex-1 px-5 py-4 rounded-2xl border border-green-300 focus:outline-none">
+            <button classname="bg-green-700 text-white px-8 py-4 rounded-2xl hover:bg-green-800 transition">
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer classname="bg-green-900 text-green-100 py-10 px-6">
+        <div classname="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+          <div>
+            <h3 classname="text-2xl font-bold mb-4">Organic Green</h3>
+            <p>
+              Bringing healthy, organic, and eco-friendly products closer to
+              your family.
+            </p>
+          </div>
+
+          <div>
+            <h3 classname="text-2xl font-bold mb-4">Quick Links</h3>
+            <ul classname="space-y-2">
+              <li>Home</li>
+              <li>Products</li>
+              <li>Categories</li>
+              <li>Testimonials</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 classname="text-2xl font-bold mb-4">Contact</h3>
+            <p>Email: support@organicgreen.com</p>
+            <p>Phone: +91 98765 43210</p>
+          </div>
+        </div>
+
+        <div classname="text-center mt-10 border-t border-green-700 pt-6 text-sm">
+          © 2026 Organic Green. All rights reserved.
+        </div>
+      </footer>
+    </div>
+  );
+}
+</body></html>

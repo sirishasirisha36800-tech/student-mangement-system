@@ -1,0 +1,186 @@
+export default function MovieStudioWebsite() {
+  const cast = [
+    {
+      name: "Ava Reynolds",
+      role: "Lead Detective",
+      image:
+        "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200&auto=format&fit=crop",
+    },
+    {
+      name: "Liam Carter",
+      role: "The Villain",
+      image:
+        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop",
+    },
+    {
+      name: "Sophia Lee",
+      role: "Tech Specialist",
+      image:
+        "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop",
+    },
+  ];
+
+  const movies = [
+    {
+      title: "Shadow City",
+      image:
+        "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&auto=format&fit=crop",
+    },
+    {
+      title: "Neon Horizon",
+      image:
+        "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?q=80&w=1200&auto=format&fit=crop",
+    },
+    {
+      title: "Echoes of Time",
+      image:
+        "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?q=80&w=1200&auto=format&fit=crop",
+    },
+    {
+      title: "Final Orbit",
+      image:
+        "https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?q=80&w=1200&auto=format&fit=crop",
+    },
+  ];
+
+  return (
+    <div className="bg-black text-white min-h-screen overflow-x-hidden font-sans">
+      {/* Hero Section */}
+      <section
+        className="relative h-screen bg-cover bg-center flex items-center justify-center"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1505685296765-3a2736de412f?q=80&w=1600&auto=format&fit=crop')",
+        }}
+      >
+        <div className="absolute inset-0 bg-black/70 backdrop-blur-[2px]" />
+
+        <div className="absolute inset-0 animate-pulse bg-gradient-to-r from-red-500/10 via-transparent to-yellow-500/10" />
+
+        <div className="relative z-10 text-center px-6 max-w-4xl">
+          <h1 className="text-6xl md:text-8xl font-extrabold tracking-[0.2em] uppercase drop-shadow-[0_0_25px_rgba(255,0,0,0.8)]">
+            NOVA STUDIOS
+          </h1>
+
+          <p className="mt-6 text-lg md:text-2xl text-gray-300 leading-relaxed">
+            Experience blockbuster storytelling with cinematic visuals,
+            immersive soundtracks, and legendary performances.
+          </p>
+
+          <div className="mt-10 flex justify-center gap-4 flex-wrap">
+            <button className="px-8 py-4 rounded-full bg-red-600 hover:bg-red-700 transition duration-300 text-lg font-semibold shadow-[0_0_20px_rgba(255,0,0,0.6)]">
+              Watch Trailer
+            </button>
+
+            <button className="px-8 py-4 rounded-full border border-white hover:bg-white hover:text-black transition duration-300 text-lg font-semibold">
+              Explore Movies
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Movie Posters */}
+      <section className="py-20 px-6 bg-gradient-to-b from-black via-zinc-900 to-black">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-14 tracking-wide">
+            Featured Films
+          </h2>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            {movies.map((movie, index) => (
+              <div
+                key={index}
+                className="group relative overflow-hidden rounded-3xl shadow-2xl border border-zinc-800 hover:border-red-500 transition duration-500"
+              >
+                <img
+                  src={movie.image}
+                  alt={movie.title}
+                  className="h-[500px] w-full object-cover group-hover:scale-110 transition duration-700"
+                />
+
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
+
+                <div className="absolute bottom-0 p-6">
+                  <h3 className="text-2xl font-bold">{movie.title}</h3>
+                  <p className="text-gray-300 mt-2">
+                    A cinematic masterpiece packed with suspense and action.
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Trailer Section */}
+      <section className="relative py-24 px-6 overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-r from-red-900/20 to-yellow-900/20 blur-3xl" />
+
+        <div className="relative max-w-6xl mx-auto text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-10">
+            Official Trailer
+          </h2>
+
+          <div className="rounded-3xl overflow-hidden shadow-[0_0_40px_rgba(255,0,0,0.4)] border border-red-500/20">
+            <iframe
+              className="w-full h-[250px] sm:h-[400px] md:h-[600px]"
+              src="https://www.youtube.com/embed/EXeTwQWrcwY"
+              title="Movie Trailer"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Cast Section */}
+      <section className="py-24 px-6 bg-zinc-950">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16">
+            Meet The Cast
+          </h2>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+            {cast.map((member, index) => (
+              <div
+                key={index}
+                className="group relative bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-red-500 transition duration-500 shadow-xl"
+              >
+                <img
+                  src={member.image}
+                  alt={member.name}
+                  className="w-full h-[450px] object-cover group-hover:scale-105 transition duration-700"
+                />
+
+                <div className="p-6 text-center">
+                  <h3 className="text-2xl font-bold">{member.name}</h3>
+                  <p className="text-red-400 mt-2">{member.role}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Cinematic Banner */}
+      <section className="relative py-28 px-6 text-center overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(255,0,0,0.15),_transparent_60%)]" />
+
+        <div className="relative max-w-4xl mx-auto">
+          <h2 className="text-5xl md:text-7xl font-extrabold tracking-widest uppercase drop-shadow-[0_0_25px_rgba(255,255,255,0.3)]">
+            Feel The Cinema
+          </h2>
+
+          <p className="mt-8 text-lg md:text-xl text-gray-300 leading-relaxed">
+            Dive into a world of epic storytelling, stunning visuals, and
+            unforgettable cinematic experiences crafted for the big screen.
+          </p>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-zinc-800 py-8 text-center text-gray-400 text-sm bg-black">
+        © 2026 Nova Studios. All Rights Reserved.
+      </footer>
+    </div>
+  );
+}

@@ -1,0 +1,138 @@
+
+<!-- saved from url=(0045)file:///C:/Users/RK/Desktop/dash%20board.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252"></head><body>export default function ProductivityDashboard() {
+  const columns = [
+    {
+      title: 'To Do',
+      tasks: [
+        { title: 'Wireframe Landing Page', progress: 20, priority: 'High' },
+        { title: 'Research Competitors', progress: 45, priority: 'Medium' },
+      ],
+    },
+    {
+      title: 'In Progress',
+      tasks: [
+        { title: 'Build Dashboard UI', progress: 70, priority: 'High' },
+        { title: 'API Integration', progress: 55, priority: 'Medium' },
+      ],
+    },
+    {
+      title: 'Completed',
+      tasks: [
+        { title: 'Project Setup', progress: 100, priority: 'Low' },
+        { title: 'Database Schema', progress: 100, priority: 'Low' },
+      ],
+    },
+  ];
+
+  const stats = [
+    { label: 'Total Tasks', value: 24 },
+    { label: 'Completed', value: 12 },
+    { label: 'In Progress', value: 8 },
+    { label: 'Pending', value: 4 },
+  ];
+
+  return (
+    <div classname="min-h-screen bg-slate-100 p-6">
+      <div classname="max-w-7xl mx-auto space-y-6">
+        {/* Header */}
+        <div classname="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h1 classname="text-4xl font-bold text-slate-800">Productivity Dashboard</h1>
+            <p classname="text-slate-500 mt-1">Track tasks, monitor progress, and stay productive.</p>
+          </div>
+
+          <button classname="bg-blue-600 hover:bg-blue-700 transition text-white px-5 py-3 rounded-2xl shadow-lg font-medium">
+            + Add Task
+          </button>
+        </div>
+
+        {/* Stats */}
+        <div classname="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {stats.map((stat) =&gt; (
+            <div key="{stat.label}" classname="bg-white rounded-2xl shadow-md p-5 border border-slate-200">
+              <p classname="text-slate-500 text-sm">{stat.label}</p>
+              <h2 classname="text-3xl font-bold mt-2 text-slate-800">{stat.value}</h2>
+            </div>
+          ))}
+        </div>
+
+        {/* Overall Progress */}
+        <div classname="bg-white rounded-2xl shadow-md p-6 border border-slate-200">
+          <div classname="flex items-center justify-between mb-3">
+            <h2 classname="text-xl font-semibold text-slate-800">Overall Project Progress</h2>
+            <span classname="text-blue-600 font-bold">68%</span>
+          </div>
+
+          <div classname="w-full bg-slate-200 rounded-full h-4 overflow-hidden">
+            <div classname="bg-blue-600 h-full rounded-full transition-all duration-500" style="{{" width:="" '68%'="" }}="">
+          </div>
+        </div>
+
+        {/* Kanban Board */}
+        <div classname="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {columns.map((column) =&gt; (
+            <div key="{column.title}" classname="bg-slate-50 rounded-2xl p-4 border border-slate-200 shadow-sm">
+              <div classname="flex items-center justify-between mb-4">
+                <h2 classname="text-xl font-bold text-slate-800">{column.title}</h2>
+                <span classname="bg-slate-200 text-slate-700 text-sm px-3 py-1 rounded-full">
+                  {column.tasks.length}
+                </span>
+              </div>
+
+              <div classname="space-y-4">
+                {column.tasks.map((task, index) =&gt; (
+                  <div key="{index}" classname="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div classname="flex items-start justify-between mb-3">
+                      <h3 classname="font-semibold text-slate-800">{task.title}</h3>
+                      <span classname="{`text-xs" px-2="" py-1="" rounded-full="" font-medium="" ${="" task.priority="==" 'high'="" ?="" 'bg-red-100="" text-red-600'="" :="" 'medium'="" 'bg-yellow-100="" text-yellow-700'="" 'bg-green-100="" text-green-700'="" }`}="">
+                        {task.priority}
+                      </span>
+                    </div>
+
+                    <div classname="mb-2 flex items-center justify-between text-sm text-slate-500">
+                      <span>Progress</span>
+                      <span>{task.progress}%</span>
+                    </div>
+
+                    <div classname="w-full bg-slate-200 rounded-full h-3 overflow-hidden">
+                      <div classname="bg-blue-500 h-full rounded-full" style="{{" width:="" `${task.progress}%`="" }}="">
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Team Section */}
+        <div classname="bg-white rounded-2xl shadow-md p-6 border border-slate-200">
+          <div classname="flex items-center justify-between mb-5">
+            <h2 classname="text-2xl font-bold text-slate-800">Team Productivity</h2>
+            <button classname="text-blue-600 font-medium hover:underline">View Details</button>
+          </div>
+
+          <div classname="space-y-5">
+            {[
+              { name: 'Alex', progress: 90 },
+              { name: 'Sophia', progress: 75 },
+              { name: 'Michael', progress: 60 },
+            ].map((member) =&gt; (
+              <div key="{member.name}">
+                <div classname="flex justify-between text-sm mb-2">
+                  <span classname="font-medium text-slate-700">{member.name}</span>
+                  <span classname="text-slate-500">{member.progress}%</span>
+                </div>
+
+                <div classname="w-full bg-slate-200 rounded-full h-3 overflow-hidden">
+                  <div classname="bg-emerald-500 h-full rounded-full" style="{{" width:="" `${member.progress}%`="" }}="">
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+</div></div></div></body></html>
